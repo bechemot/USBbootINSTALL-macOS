@@ -1,0 +1,3 @@
+#!/bin/bash
+EXEC_DIR=$(dirname "$0")
+"$EXEC_DIR/../Resources/launcher.sh"
